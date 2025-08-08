@@ -12,7 +12,7 @@
 
    Виконайте команду:
    ```bash
-   curl https://cli.nexus.xyz/ | sh
+   sudo curl https://cli.nexus.xyz/ | sh
    ```
 
    Перевірте встановлення:
